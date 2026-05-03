@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon CV - Engineering Student</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #fff;
+            color: #333;
+        }
+        /* Header */
+        
+        .top-banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background: #f8f2f7;
+        }
+        
+        .brand {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+        }
+        /* Main Layout */
+        
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 2rem;
+            gap: 2rem;
+        }
+        /* Sidebar */
+        
+        .sidebar {
+            flex: 1 1 200px;
+            background: #f0f0f0;
+            padding: 1rem;
+            border-radius: 8px;
+            height: fit-content;
+        }
+        /* Product Section */
+        
+        .product-section {
+            flex: 3 1 600px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: flex-start;
+        }
+        
+        .product-card {
+            flex: 1 1 calc(33.33% - 1rem);
+            background: #fff5fc;
+            border-radius: 10px;
+            padding: 1rem;
+            box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .product-card img {
+            width: 100%;
+            border-radius: 8px;
+            height: 150px;
+            object-fit: cover;
+        }
+        
+        .product-card h4 {
+            margin: 10px 0 5px;
+        }
+        
+        .product-card p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .product-card span {
+            display: block;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+        
+        .product-card button {
+            padding: 0.5rem 1rem;
+            background-color: #d63384;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        /* Footer */
+        
+        .footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            background: #222;
+            color: #fff;
+            padding: 1rem 2rem;
+        }
+        
+        .footer-left,
+        .footer-center,
+        .footer-right {
+            flex: 1 1 200px;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            justify-content: center;
+        }
+        
+        .footer-center input {
+            padding: 0.5rem;
+            border: none;
+            border-radius: 5px;
+        }
+        
+        .footer-center button {
+            padding: 0.5rem 1rem;
+            background-color: #d63384;
+            border: none;
+            color: white;
+            border-radius: 5px;
+        }
+        /* Responsive Design */
+        
+        @media (max-width: 992px) {
+            .product-card {
+                flex: 1 1 calc(50% - 1rem);
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .top-banner {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+            .main-content {
+                flex-direction: column;
+            }
+            .product-card {
+                flex: 1 1 100%;
+            }
+            .footer {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans leading-relaxed">
+
+    <div class="max-w-4xl mx-auto my-10 bg-white shadow-md rounded-lg overflow-hidden">
+
+        <div class="flex flex-col md:flex-row items-center p-6 bg-green-600 text-white">
+            <img src="user.jpg" alt="Photo de profil" class="w-32 h-32 rounded-full border-4 border-white shadow-md mb-4 md:mb-0 md:mr-6">
+            <div>
+                <h1 class="text-3xl font-bold">Benaissa Maria Aridje</h1>
+                <p class="text-lg">Engineering Student</p>
+                <p class="text-sm mt-2">📍 Batna, Algérie | 📧 mariaaridje4@gmail.com | 📞 +213 94 11 10 02</p>
+                <div class="mt-1">
+                    <a href="https://linkedin.com/in/Benaissamaria" target="_blank" class="underline hover:text-gray-200">LinkedIn</a> |
+                    <a href="https://github.com/Benaissamaria" target="_blank" class="underline hover:text-gray-200">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="p-6 border-b">
+            <h2 class="text-xl font-semibold mb-2">À propos de moi</h2>
+            <p>Student at the Higher National School of Renewable Energies, Environment and Sustainable Development, 3rd year Renewable Energies Student.</p>
+        </section>
+
+        <section class="p-6 border-b">
+            <h2 class="text-xl font-semibold mb-4">Compétences</h2>
+            <div class="grid grid-cols-2 gap-4">
+                <ul class="list-disc ml-5">
+                    <li>Soft skills</li>
+                    <li>Communication</li>
+                    <li>Graphic Design</li>
+                    <li>Video editing</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="p-6 border-b">
+            <h2 class="text-xl font-semibold mb-4">Expériences professionnelles</h2>
+            <div>
+                <h3 class="font-bold">Stagiaire – CDER</h3>
+                <ul class="list-disc ml-5 mt-2">
+                    <li>Description de la mission ou des tâches accomplies.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="p-6 border-b">
+            <h2 class="text-xl font-semibold mb-4">Formations</h2>
+            <div>
+                <h3 class="font-bold">Etudiante en Energie renouvelable</h3>
+                <p class="text-sm text-gray-600">2023 - present</p>
+            </div>
+        </section>
+
+        <section class="p-6 border-b">
+            <h2 class="text-xl font-semibold mb-4">Langues</h2>
+            <ul class="list-disc ml-5">
+                <li>Français : Courant</li>
+                <li>Anglais : Intermédiaire</li>
+                <li>Arabe : Langue maternelle</li>
+            </ul>
+        </section>
+
+        <section class="p-6">
+            <h2 class="text-xl font-semibold mb-4">Centres d'intérêt</h2>
+            <p>Photographie, cooking, video-games.</p>
+        </section>
+
+        <footer class="bg-green-600 text-white text-center py-4">
+            © 2026 Maria Benaissa. Tous droits réservés.
+        </footer>
+    </div>
+
+</body>
+
+</html>
